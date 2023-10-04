@@ -7,9 +7,9 @@
 #include "IShape.h"
 
 class Triangle : public IShape {
-
-private:
     virtual void draw() override;
+private:
+
 };
 
 

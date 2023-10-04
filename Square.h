@@ -7,9 +7,10 @@
 #include "IShape.h"
 
 class Square : public IShape {
+    virtual void draw() override;
 
 private:
-    virtual void draw() override;
+    float length;
 };
 
 

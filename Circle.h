@@ -7,10 +7,11 @@
 #include "IShape.h"
 
 class Circle : public IShape{
-
-
-private:
     virtual void draw() override;
+    Circle(float x, float y);
+private:
+    float radius;
+
 };
 
 
