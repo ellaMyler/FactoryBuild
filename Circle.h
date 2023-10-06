@@ -8,9 +8,11 @@
 
 class Circle : public IShape{
     virtual void draw() override;
-    Circle(float x, float y);
+    Circle(float x, float y, float radius) :
+    x(x), y(y), radius(radius){}
+
 private:
-    float radius;
+    float radius, x, y;
 
 };
 

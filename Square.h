@@ -8,9 +8,10 @@
 
 class Square : public IShape {
     virtual void draw() override;
-
+    Square(float s1, float s2, float s3, float s4, float x, float y) :
+    side1(s1), side2(s2), side3(s3), side4(s4), x(x), y(y) {}
 private:
-    float length;
+    float side1, side2, side3, side4, x, y;
 };
 
 
