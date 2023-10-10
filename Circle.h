@@ -5,15 +5,18 @@
 #ifndef FACTORYBUILD_CIRCLE_H
 #define FACTORYBUILD_CIRCLE_H
 #include "IShape.h"
+#include <iostream>
 
 class Circle : public IShape{
-    virtual void draw() override;
-    Circle(float x, float y, float radius) :
-    x(x), y(y), radius(radius){}
+public:
+    float x = 3;
+    float y = 3;
+    float radius = 5;
 
-private:
-    float radius, x, y;
-
+    std::string typeAsString();
+    Circle();
+    virtual ~Circle();
+    void draw() override;
 };
 
 

@@ -3,3 +3,9 @@
 //
 
 #include "Square.h"
+
+
+
+std::string Square::typeAsString() {
+    return "Square";
+}

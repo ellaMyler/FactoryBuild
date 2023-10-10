@@ -3,3 +3,8 @@
 //
 
 #include "Circle.h"
+
+
+std::string Circle::typeAsString() {
+    return "Circle";
+}

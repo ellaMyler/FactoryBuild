@@ -2,6 +2,7 @@
 // Created by Ella Myler on 10/4/23.
 //
 #include <iostream>
+#include <string>
 #ifndef FACTORYBUILD_ISHAPE_H
 #define FACTORYBUILD_ISHAPE_H
 

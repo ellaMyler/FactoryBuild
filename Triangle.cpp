@@ -3,3 +3,7 @@
 //
 
 #include "Triangle.h"
+
+std::string Triangle::typeAsString() {
+    return "Triangle";
+}
