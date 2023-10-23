@@ -16,12 +16,10 @@ public:
     float y2 = 8;
     float y3 = 7;
 
-    std::string typeAsString();
-    Triangle();
-    virtual ~Triangle();
-    void draw() override;
-
-
+    std::string typeAsString() override;
+    Triangle() = default;
+    ~Triangle() = default;
+    virtual void draw() override;
 };
 
 

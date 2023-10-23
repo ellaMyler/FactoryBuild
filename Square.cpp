@@ -4,7 +4,10 @@
 
 #include "Square.h"
 
-
+void Square::draw() {
+    std::cout << "The side lengths are " << sideLength <<
+    " with the center point at " << x << "," << y << std::endl;
+}
 
 std::string Square::typeAsString() {
     return "Square";

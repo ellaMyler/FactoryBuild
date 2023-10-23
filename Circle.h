@@ -13,10 +13,10 @@ public:
     float y = 3;
     float radius = 5;
 
-    std::string typeAsString();
-    Circle();
-    virtual ~Circle();
-    void draw() override;
+    std::string typeAsString() override;
+    Circle() = default;
+    ~Circle() = default;
+    virtual void draw() override;
 };
 
 

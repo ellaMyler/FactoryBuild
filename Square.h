@@ -13,11 +13,10 @@ public:
     float y = 6;
     float sideLength = 9;
 
-    std::string typeAsString();
-    Square();
-    virtual ~Square();
-    void draw() override;
-
+    std::string typeAsString() override;
+    Square() = default;
+    ~Square() = default;
+    virtual void draw() override;
 };
 
 
